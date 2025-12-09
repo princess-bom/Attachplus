@@ -1,0 +1,10 @@
+{
+  "id": "media-embed-helper",
+  "name": "Media Embed Helper",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Automatically saves dragged or selected media files to a specific vault folder and embeds them into your note.",
+  "author": "eddy",
+  "authorUrl": "https://github.com/your-github-id",
+  "isDesktopOnly": false
+}

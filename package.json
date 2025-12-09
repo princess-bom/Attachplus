@@ -1,0 +1,27 @@
+{
+  "name": "media-embed-helper",
+  "version": "1.0.0",
+  "description": "Obsidian plugin that saves dragged or selected media files to a target folder and embeds them into the current note.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild src/main.ts --bundle --outdir=. --external:obsidian --format=cjs --platform=browser --target=es2018 --sourcemap",
+    "build": "esbuild src/main.ts --bundle --outdir=. --external:obsidian --format=cjs --platform=browser --target=es2018 --minify",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "obsidian-plugin",
+    "media",
+    "embed"
+  ],
+  "author": "eddy",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "esbuild": "^0.23.1",
+    "obsidian": "^1.5.8",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
